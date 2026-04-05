@@ -1,0 +1,54 @@
+package com.kh.plan;
+
+public class Plan {}
+
+/*
+ * 음... 꼬치구이(skewer)를 주제로 해볼까...
+ * 
+ *  Create : 새로운 꼬치구이를 등록 
+ * 
+ *  Read   : 전체 메뉴를 보거나 특정 재료가 들어간 꼬치를 조회
+ * 
+ *  Update : 꼬치의 가격이나 원산지?나 재료 수정
+ *  
+ *  Delete : 재료가 소진되어 품절된 재료들이 들어간 꼬치나 단종된 메뉴를 삭제
+ */
+
+ /*
+  * 	  Skewer
+  * - skewer : String
+  * - name   : String
+  * - price  : int
+  * + getter() / setter()
+  */
+
+ /*
+  *     SkewerView
+  * - sc : Scanner
+  * - skc : SkewerController
+  * + mainMenu : void
+  * 
+  */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

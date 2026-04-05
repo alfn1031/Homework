@@ -1,0 +1,29 @@
+package com.kh.service;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import com.kh.model.dto.BookDto;
+import com.kh.model.vo.Book;
+
+public class LibraryService {
+	private List<Book> list = new ArrayList<>();
+	private int id = 1;
+	
+	public void addBook(int id, String title, String author, String publisher) {
+		Book addBook = new Book(id, title, author, publisher);
+		list.add(addBook);
+		System.out.println(addBook.getBookTitle());
+		
+	}
+	
+	public List<Book> selectAll() {
+		return list;
+	}
+	
+	public Book addBook(BookDto fpd) {
+		list.add(new Book(++id, fpd.getTitle(), fpd.getAuthor(), fpd.getPublisher()));
+		return list;
+	}
+
+}

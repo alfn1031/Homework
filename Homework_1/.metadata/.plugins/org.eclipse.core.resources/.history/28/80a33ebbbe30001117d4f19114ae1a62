@@ -1,0 +1,17 @@
+package com.kh.controller;
+
+import com.kh.service.LibraryService;
+import com.kh.view.LibraryView;
+
+public class LibraryController {
+	private LibraryService ls = new LibraryService();
+	private LibraryView lv = new LibraryView();
+	
+	public void run() {
+		while(true) {
+			int menu = view.mainMenu();
+		}
+	}
+	
+
+}

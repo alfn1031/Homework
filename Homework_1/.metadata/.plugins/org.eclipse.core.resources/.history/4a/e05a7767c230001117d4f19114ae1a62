@@ -1,0 +1,26 @@
+package com.kh.controller;
+
+import com.kh.service.LibraryService;
+import com.kh.view.LibraryView;
+
+public class LibraryController {
+	private LibraryService ls = new LibraryService();
+	private LibraryView lv = new LibraryView();
+	
+	public void run() {
+		
+		while(true) {
+			int id = lv.mainMenu();
+			if(id == 1) {
+				String title = lv.inputTitle();
+				String author = lv.inputAuthor();
+				ls.addBook(id, title, author);
+				System.out.println("책 등록을 완료했습니다.");
+			} else if (id == 0) {
+				break;
+			}
+		}
+	}
+	
+
+}

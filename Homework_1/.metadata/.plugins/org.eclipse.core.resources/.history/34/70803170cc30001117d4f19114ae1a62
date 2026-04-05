@@ -1,0 +1,20 @@
+package com.kh.controller;
+
+import java.util.List;
+
+import com.kh.service.LibraryService;
+import com.kh.vo.Book;
+
+public class LibraryController {
+	private LibraryService ls = new LibraryService();
+	
+	public List<Book> selectAll() {
+		List<Book> list = ls.selectAll();
+		return list;
+	}
+	
+	public void addBook(String title, String author, String publisher) {
+		
+	}
+	
+}

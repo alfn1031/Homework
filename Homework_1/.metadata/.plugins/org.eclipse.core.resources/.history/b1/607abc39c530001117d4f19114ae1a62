@@ -1,0 +1,36 @@
+package com.kh.view;
+
+import java.util.Scanner;
+
+import com.kh.controller.LibraryController;
+
+public class LibraryView {
+	private Scanner sc = new Scanner(System.in);
+	private LibraryController lc = new LibraryController();
+	
+	
+	public int mainMenu() {
+		System.out.println("도서관 관리 프로그램입니다");
+		System.out.println("===================");
+		System.out.println("1. 책 등록하기");
+		System.out.println("2. 책 조회하기");
+		System.out.println("3. 책 수정하기");
+		System.out.println("4. 책 삭제하기");
+		System.out.println("0. 프로그램 종료하기");
+		System.out.println("===================");
+		System.out.print("메뉴를 선택해주세요 > ");
+		return sc.nextInt();
+	}
+	
+	public String inputTitle() {
+		System.out.print("책 제목을 입력해주세요 : ");
+		sc.nextLine();
+		return sc.nextLine();
+	}
+	
+	public String inputAuthor() {
+		System.out.print("글쓴이를 입력해주세요 : ");
+		return sc.nextLine();
+	}
+	
+}

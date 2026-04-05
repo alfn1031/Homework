@@ -1,0 +1,8 @@
+package com.kh.model.dto;
+
+public class Bookdto {
+	private String title;
+	private String author;
+	private String publisher;
+
+}

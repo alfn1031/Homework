@@ -1,0 +1,24 @@
+package com.kh.service;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import com.kh.model.Book;
+
+public class LibraryService {
+	private List<Book> list = new ArrayList<>();
+	private int nextId = 1;
+	
+	public void addBook(int id, String title, String author) {
+		Book addBook = new Book(nextId++, title, author);
+		bookList.add(addBook);
+		System.out.println(addBook.getBookTitle());
+		
+	}
+	
+	public List<Book> sesctAll() {
+		return bookList;
+	}
+	
+
+}
