@@ -20,7 +20,7 @@ public class BookDao {
 				wr.newLine();
 			}
 		} catch(IOException e) {
-			
+			e.printStackTrace();
 		}
 	} 
 

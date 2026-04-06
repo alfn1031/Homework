@@ -5,39 +5,9 @@ public class Book {
 	private String bookTitle;
 	private String bookAuthor;
 	private String publisher;
-	
-	public int getBookId() {
-		return bookId;
+	public Book() {
+		super();
 	}
-
-	public void setBookId(int bookId) {
-		this.bookId = bookId;
-	}
-
-	public String getBookTitle() {
-		return bookTitle;
-	}
-
-	public void setBookTitle(String bookTitle) {
-		this.bookTitle = bookTitle;
-	}
-
-	public String getBookAuthor() {
-		return bookAuthor;
-	}
-
-	public void setBookAuthor(String bookAuthor) {
-		this.bookAuthor = bookAuthor;
-	}
-
-	public String getPublisher() {
-		return publisher;
-	}
-
-	public void setPublisher(String publisher) {
-		this.publisher = publisher;
-	}
-
 	public Book(int bookId, String bookTitle, String bookAuthor, String publisher) {
 		super();
 		this.bookId = bookId;
@@ -45,11 +15,18 @@ public class Book {
 		this.bookAuthor = bookAuthor;
 		this.publisher = publisher;
 	}
-
-	public Book() {
-		super();
+	public int getBookId() {
+		return bookId;
 	}
-
+	public String getBookTitle() {
+		return bookTitle;
+	}
+	public String getBookAuthor() {
+		return bookAuthor;
+	}
+	public String getPublisher() {
+		return publisher;
+	}
 	@Override
 	public String toString() {
 		return "Book [bookId=" + bookId + ", bookTitle=" + bookTitle + ", bookAuthor=" + bookAuthor + ", publisher="
@@ -57,5 +34,5 @@ public class Book {
 	}
 	
 	
-
 }
+
